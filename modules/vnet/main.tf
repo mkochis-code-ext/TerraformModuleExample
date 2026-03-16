@@ -1,13 +1,3 @@
-terraform {
-  required_providers {
-    azurerm = {
-      source  = "hashicorp/azurerm"
-      version = ">= 3.0.0"
-    }
-  }
-  required_version = ">= 1.3.0"
-}
-
 resource "azurerm_virtual_network" "this" {
   name                = var.name
   resource_group_name = var.resource_group_name
